@@ -1,1 +1,1 @@
-Adding live resource to [read xml file using jQuery](https://github.com/mdn/sprints/issues/1302)
+Adding live resource to [read xml file using jQuery](https://www.stoodq.com/article/read-xml-file-using-jquery-3)
